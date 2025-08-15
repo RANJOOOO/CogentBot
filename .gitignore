@@ -1,0 +1,34 @@
+# Environment variables
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Debug files
+debug/
+debug_data.json
+debug_response.json
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python distribution/packaging
+dist/
+build/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+conversation_history.json
+response_history.json
+thought_history.json
